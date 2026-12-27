@@ -33,6 +33,8 @@ const MEMBERS = [
   ["成田香姫奈", "https://kohinanarita.officialfc.jp"],
   ["下尾みう", "https://miumiuhouse.officialfc.jp"],
   ["橋本陽菜", "https://harunahashimoto.officialfc.jp"],
+  ["黒須遥香", "https://hachansunflower.officialfc.jp"],
+  ["山根涼羽", "https://zunchan.officialfc.jp"],
 ];
 
 const MAX_ITEMS_PER_MEMBER = 20;
